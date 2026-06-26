@@ -352,4 +352,6 @@ def notify_sns(original_key, output_key, original_size, compressed_size, savings
 - GitHub: https://github.com/iamsakshithorat
 
 ---
-
+<img width="1918" height="801" alt="Image" src="https://github.com/user-attachments/assets/9aef0c84-91ba-4a53-aeee-686c7c6ee672" />
+<img width="1913" height="858" alt="Image" src="https://github.com/user-attachments/assets/bb106a83-4dce-405d-ad97-7eb382160457" />
+<img width="868" height="1600" alt="Image" src="https://github.com/user-attachments/assets/38829faf-769d-466d-ae01-83d1ef20eb95" />
